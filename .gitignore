@@ -1,0 +1,12 @@
+# Build output
+dist/
+build/
+*.spec
+
+# Preview image (generated)
+app_icon_preview.png
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
